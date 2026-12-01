@@ -2,8 +2,9 @@
 
 - ID: `belarus-admission-prototype`
 - Kwork: https://kwork.ru/portfolio/24353213
-- Kwork проверен: 2026-11-03
-- FL.ru: не указан
+- Kwork проверен: 2026-11-30
+- FL.ru: https://www.fl.ru/user/flarich2281337/portfolio/8119999/
+- FL.ru проверен: 2026-11-30
 - Сайт: не указан
 - Сайт проверен: -
 - Тип: прототип лендинга, 10 блоков

@@ -2,10 +2,11 @@
 
 - ID: `anode-grounding-landing`
 - Kwork: https://kwork.ru/portfolio/24314698
-- Kwork проверен: 2026-11-03
+- Kwork проверен: 2026-11-30
 - FL.ru: https://www.fl.ru/user/flarich2281337/portfolio/8086714/
+- FL.ru проверен: 2026-11-30
 - Сайт: https://anodfero.ru/
-- Сайт проверен: 2026-10-25
+- Сайт проверен: 2026-11-30
 - Тип: B2B-лендинг промышленного продукта
 - Год в презентации: не указан
 - Платформа: Tilda (указана на FL.ru)

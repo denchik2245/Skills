@@ -2,8 +2,9 @@
 
 - ID: `private-house-construction-landing`
 - Kwork: https://kwork.ru/portfolio/24314496
-- Kwork проверен: 2026-11-03
-- FL.ru: не указан
+- Kwork проверен: 2026-11-30
+- FL.ru: https://www.fl.ru/user/flarich2281337/portfolio/8017325/
+- FL.ru проверен: 2026-11-30
 - Сайт: не указан
 - Сайт проверен: -
 - Тип: дизайн лендинга строительства частных домов бизнес-класса

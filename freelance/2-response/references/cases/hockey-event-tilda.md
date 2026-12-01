@@ -2,8 +2,9 @@
 
 - ID: `hockey-event-tilda`
 - Kwork: https://kwork.ru/portfolio/24314685
-- Kwork проверен: 2026-11-03
+- Kwork проверен: 2026-11-30
 - FL.ru: https://www.fl.ru/user/flarich2281337/portfolio/8045752/
+- FL.ru проверен: 2026-11-30
 - Сайт: не указан
 - Сайт проверен: -
 - Тип: лендинг мероприятия

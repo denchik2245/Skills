@@ -2,10 +2,11 @@
 
 - ID: `flooring-store-redesign`
 - Kwork: https://kwork.ru/portfolio/24314814
-- Kwork проверен: 2026-11-03
+- Kwork проверен: 2026-11-30
 - FL.ru: https://www.fl.ru/user/flarich2281337/portfolio/7995837/
+- FL.ru проверен: 2026-11-30
 - Сайт: https://parquetdeco.ru/
-- Сайт проверен: 2026-10-25
+- Сайт проверен: 2026-11-30
 - Тип: интернет-магазин
 - Год в презентации: 2025
 - Платформа: не указана

@@ -2,10 +2,11 @@
 
 - ID: `electronics-store-tilda`
 - Kwork: https://kwork.ru/portfolio/24359950
-- Kwork проверен: 2026-11-03
+- Kwork проверен: 2026-11-30
 - FL.ru: https://www.fl.ru/user/flarich2281337/portfolio/8086703/
+- FL.ru проверен: 2026-11-30
 - Сайт: https://dunaeffstore.ru/
-- Сайт проверен: 2026-10-25
+- Сайт проверен: 2026-11-30
 - Тип: интернет-магазин электроники
 - Год в презентации: 2026
 - Платформа: Tilda (указана на FL.ru)

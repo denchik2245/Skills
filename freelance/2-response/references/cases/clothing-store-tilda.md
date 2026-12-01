@@ -2,10 +2,11 @@
 
 - ID: `clothing-store-tilda`
 - Kwork: https://kwork.ru/portfolio/24359951
-- Kwork проверен: 2026-11-03
+- Kwork проверен: 2026-11-30
 - FL.ru: https://www.fl.ru/user/flarich2281337/portfolio/8086704/
+- FL.ru проверен: 2026-11-30
 - Сайт: https://uniquephilosophy.ru/
-- Сайт проверен: 2026-10-25
+- Сайт проверен: 2026-11-30
 - Тип: интернет-магазин женской одежды
 - Год в презентации: 2026
 - Платформа: Tilda (указана на FL.ru и опубликованном сайте)

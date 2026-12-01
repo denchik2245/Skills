@@ -2,8 +2,9 @@
 
 - ID: `course-summaries-hero`
 - Kwork: https://kwork.ru/portfolio/24341624
-- Kwork проверен: 2026-11-03
-- FL.ru: не указан
+- Kwork проверен: 2026-11-30
+- FL.ru: https://www.fl.ru/user/flarich2281337/portfolio/8120016/
+- FL.ru проверен: 2026-11-30
 - Сайт: не указан
 - Сайт проверен: -
 - Тип: концепция первого экрана, компьютер и телефон

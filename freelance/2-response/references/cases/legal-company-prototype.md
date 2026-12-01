@@ -2,8 +2,9 @@
 
 - ID: `legal-company-prototype`
 - Kwork: https://kwork.ru/portfolio/24353216
-- Kwork проверен: 2026-11-03
-- FL.ru: не указан
+- Kwork проверен: 2026-11-30
+- FL.ru: https://www.fl.ru/user/flarich2281337/portfolio/8119992/
+- FL.ru проверен: 2026-11-30
 - Сайт: не указан
 - Сайт проверен: -
 - Тип: прототип главной страницы, 12 блоков
